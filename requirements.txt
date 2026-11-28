@@ -1,0 +1,10 @@
+# Version ranges, not exact pins: this environment had no network access to resolve and audit exact versions.
+# Before deploying run:  pip install pip-tools pip-audit && pip-compile --generate-hashes requirements.txt && pip-audit
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30,<1.0
+python-multipart>=0.0.18,<1.0
+pydantic>=2.8,<3.0
+google-genai>=1.0,<2.0
+PyMuPDF>=1.24,<2.0
+Pillow>=11.0,<14.0
+python-dotenv>=1.0,<2.0
