@@ -1,0 +1,40 @@
+<section class="hero">
+<h1 data-i18n="home.h1">Document risk assessment you can inspect</h1>
+<p class="lead" data-i18n="home.lead">Upload a PDF or image of a document. SentryDoc AI uses Google Gemini to look for visible signs that may deserve a closer check, shows exactly where it looked, and explains why. It is a second pair of eyes, not a verdict.</p>
+<p><a class="btn" href="/app" data-i18n="home.ctaApp">Open the app</a> <a class="btn secondary" href="/privacy" data-i18n="home.ctaPrivacy">Read how data is handled</a></p>
+</section>
+
+<h2 data-i18n="home.how">How it works</h2>
+<div class="grid">
+<div class="card"><h3 data-i18n="home.s1t">1. Sign in</h3><p data-i18n="home.s1d">Enter your email, then the 6-digit code we send. No password.</p></div>
+<div class="card"><h3 data-i18n="home.s2t">2. Upload</h3><p data-i18n="home.s2d">PDF, PNG or JPG. Files are checked by content, not just by name, and pages are rendered to images.</p></div>
+<div class="card"><h3 data-i18n="home.s3t">3. Review evidence</h3><p data-i18n="home.s3d">See a risk signal, numbered regions on the page, extracted fields and plain-language explanations.</p></div>
+<div class="card"><h3 data-i18n="home.s4t">4. Ask and verify</h3><p data-i18n="home.s4d">Ask questions about the document, download a report, then confirm with the issuer when it matters.</p></div>
+</div>
+
+<h2 data-i18n="home.what">What it does</h2>
+<ul>
+<li data-i18n="home.w1">Classifies the document and extracts key fields as read by the AI.</li>
+<li data-i18n="home.w2">Reports potential inconsistencies: typography, alignment, spacing, backgrounds, pasted elements, dates and totals, cross-page differences.</li>
+<li data-i18n="home.w3">Marks approximate regions with numbered boxes linked to each finding.</li>
+<li data-i18n="home.w4">Lists file metadata observations using fixed rules (for example, creator software and dates), as context only.</li>
+<li data-i18n="home.w5">Answers questions about the uploaded document and distinguishes what it read from what it infers.</li>
+<li data-i18n="home.w6">Keeps a dashboard of your past checks (summary only) and works in English and Hindi, in light or dark theme.</li>
+</ul>
+
+<h2 data-i18n="home.lim">Limitations you should know</h2>
+<div class="warn">
+<ul>
+<li data-i18n="home.l1">The risk score is an uncalibrated AI-generated signal, not a probability.</li>
+<li data-i18n="home.l2">The AI can miss tampering and can flag genuine documents. Poor scans reduce reliability.</li>
+<li data-i18n="home.l3">Editing software in metadata is not proof of forgery. Many genuine documents carry such tags.</li>
+<li data-i18n="home.l4">Bounding boxes are approximate.</li>
+<li data-i18n="home.l5">Only the issuing organisation can confirm authenticity. This service has no issuer-verification integration.</li>
+<li data-i18n="home.l6">Detection accuracy has not been independently measured. We do not publish accuracy figures we have not measured.</li>
+</ul></div>
+
+<h2 data-i18n="home.proc">How your document is processed</h2>
+<p data-i18n-html="home.procText">Page images are sent to Google's Gemini API to produce the analysis. They are held in server memory only, never written to a database, and deleted automatically after 30 minutes or when you delete them or sign out. A short summary of each check (not the document) is kept in your dashboard history until you delete it. See the <a href="/privacy">Privacy Policy</a> for providers, retention and your rights.</p>
+
+<h2 data-i18n="home.contact">Contact</h2>
+<p data-i18n-html="home.contactText">See <a href="/about">About &amp; contact</a>.</p>

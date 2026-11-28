@@ -1,0 +1,62 @@
+<h1>Privacy Policy</h1>
+<p><strong>Effective date:</strong> <span class="ph">[EFFECTIVE DATE]</span> · <strong>Version:</strong> 2026-11-28-draft</p>
+<p class="warn"><strong>Draft for owner review.</strong> Items in <span class="ph">[brackets]</span> must be completed by the operator, and a qualified lawyer should review this policy before launch, particularly against India's Digital Personal Data Protection Act, 2023 and its Rules, whose commencement dates should be confirmed.</p>
+
+<h2>1. Who we are</h2>
+<p>SentryDoc AI is operated by <span class="ph">[OPERATOR NAME AND STATUS, e.g. individual / student project / registered entity]</span> ("we"). Contact details are on the <a href="/about">About &amp; contact</a> page.</p>
+
+<h2>2. What we collect</h2>
+<ul>
+<li><strong>Email address</strong>, to send sign-in codes and identify your account.</li>
+<li><strong>Authentication data:</strong> a keyed hash of your current one-time code (never the code itself), attempt counters, and a hashed sign-in session token.</li>
+<li><strong>Consent record:</strong> the version of these terms you accepted and when, and your confirmation that you are 18 or older (no date of birth is collected).</li>
+<li><strong>Preferences:</strong> your chosen default analysis model and interface language, if you set them.</li>
+<li><strong>Check history (dashboard):</strong> for each analysis, a short summary stored with your account: file name, document type, risk score and category, number of findings and pages, model used, a short AI-written summary and the time. The document, its page images, extracted fields and chat are <em>not</em> part of the history. The summary is AI-generated from your document and may mention details from it.</li>
+<li><strong>Uploaded documents and AI analysis</strong>, kept only temporarily in memory (see Retention).</li>
+<li><strong>Technical and security logs</strong> such as request times and error types. The application is built not to log document contents, one-time codes or uploaded filenames (file names appear only in your dashboard history, not in logs).</li>
+</ul>
+<p>We do not collect phone numbers, addresses, dates of birth, contacts or location, and we do not use advertising or analytics trackers.</p>
+
+<h2>3. Why we use it</h2>
+<ul><li>Authentication and account security.</li><li>Analysing the documents you submit and answering your questions about them.</li><li>Abuse prevention (rate limiting) and service operation.</li><li>Meeting legal obligations.</li></ul>
+
+<h2>4. Who receives it</h2>
+<table><thead><tr><th scope="col">Provider</th><th scope="col">What it receives</th><th scope="col">Why</th></tr></thead><tbody>
+<tr><td>Google (Gemini API)</td><td>Images of your document pages, our analysis instructions, and, in chat, the earlier report and your questions</td><td>To generate the analysis and answers</td></tr>
+<tr><td>Transactional email provider: <span class="ph">[PROVIDER NAME]</span></td><td>Your email address and the message containing your code</td><td>To deliver sign-in codes</td></tr>
+<tr><td>Hosting provider: <span class="ph">[HOST NAME AND REGION]</span></td><td>All traffic to the service, including IP addresses and the data held in the running server</td><td>To run the service</td></tr>
+</tbody></table>
+<p><strong>Google's handling of your documents.</strong> Your document images do leave our server and are processed by Google. How Google may retain or use data sent to the Gemini API depends on Google's terms and on whether the API is used under a paid or free tier. <span class="ph">[OPERATOR: state which tier is in use after reading Google's current Gemini API terms, and update this paragraph; do not publish a "not used for training" statement unless the applicable terms support it.]</span></p>
+
+<h2>5. Retention</h2>
+<ul>
+<li><strong>Documents, page images, analysis and chat:</strong> held in memory only; deleted automatically 30 minutes after upload (configurable by the operator; this page shows the default), when you delete them, when you sign out, or if the server restarts.</li>
+<li><strong>One-time codes (hashed):</strong> expire after 10 minutes and are deleted when used or expired.</li>
+<li><strong>Sign-in sessions:</strong> expire after 8 hours or at sign-out.</li>
+<li><strong>Account record (email, consent record, preferences):</strong> kept until you delete your account.</li>
+<li><strong>Check history:</strong> kept until you delete an entry, clear your history or delete your account; the newest 200 entries are kept.</li>
+<li><strong>Server and security logs:</strong> <span class="ph">[RETENTION PERIOD, set according to the hosting provider's log settings]</span>.</li>
+<li><strong>Backups:</strong> <span class="ph">[STATE whether the database is backed up and for how long, or "no backups are taken"]</span>.</li>
+</ul>
+
+<h2>6. Your rights and choices</h2>
+<ul>
+<li><strong>Delete documents:</strong> use "Delete this document now" or "Delete all my open documents" in the app.</li>
+<li><strong>Delete history:</strong> delete single entries on the Dashboard, or use Account &amp; privacy → Delete my history.</li>
+<li><strong>Delete your account:</strong> Account &amp; privacy → Delete account. This removes your account record, consent record, preferences, check history, sessions and open documents immediately.</li>
+<li><strong>Access and correction:</strong> the Account &amp; privacy page shows the data we hold. To correct your email, create a new account with the new address and delete the old one, or contact us.</li>
+<li><strong>Withdraw consent:</strong> deleting your account withdraws consent to processing; you can also stop using the service at any time.</li>
+<li><strong>Grievances:</strong> contact the Grievance Officer listed on the <a href="/about">About &amp; contact</a> page. Under Indian law you may complain to the Data Protection Board of India if your grievance is not resolved.</li>
+</ul>
+
+<h2>7. Children</h2>
+<p>SentryDoc AI is for people aged 18 or over. Sign-in requires you to confirm this. We do not offer parental-consent features and do not knowingly process children's data. This is self-declaration, not age verification. If we learn that an account belongs to someone under 18, we will delete it.</p>
+
+<h2>8. International transfers</h2>
+<p>Google and our email and hosting providers may process data outside India. <span class="ph">[OPERATOR: list hosting and email provider regions.]</span></p>
+
+<h2>9. Security</h2>
+<p>Measures include hashed one-time codes with attempt limits, HttpOnly session cookies, CSRF protection, per-user isolation of documents, strict upload validation, rate limiting and security headers. No system is perfectly secure.</p>
+
+<h2>10. Changes</h2>
+<p>We will update this page and its version and effective date when the policy changes. Material changes will require acceptance at your next sign-in.</p>
