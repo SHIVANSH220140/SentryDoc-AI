@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="title.app">SentryDoc AI – App</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/css/styles.css">
+<script src="/static/js/i18n.js"></script><script src="/static/js/site.js"></script>
+</head>
+<body><a class="skip" href="#main" data-i18n="skip">Skip to main content</a>
+<svg class="sprite" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4"/></symbol>
+<symbol id="i-dash" viewBox="0 0 24 24"><path d="M4 4h7v9H4zM13 4h7v5h-7zM13 11h7v9h-7zM4 15h7v5H4z"/></symbol>
+<symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m0 0l-4 4m4-4l4 4M4 20h16"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zM4 21c0-4 4-6 8-6s8 2 8 6"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><path d="M6 11h12v9H6zM8 11V8a4 4 0 018 0v3"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h8l4 4v14H7zM15 3v4h4M10 12h6M10 16h6"/></symbol>
+<symbol id="i-cookie" viewBox="0 0 24 24"><path d="M12 3a9 9 0 109 9 4 4 0 01-4-4 4 4 0 01-5-5zM9 12h.01M14 15h.01M10 16h.01"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 10h18M7 15h3"/></symbol>
+<symbol id="i-access" viewBox="0 0 24 24"><path d="M12 7a1.5 1.5 0 100-3 1.5 1.5 0 000 3zM5 9h14M12 9v5m0 0l-3 6m3-6l3 6"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><path d="M12 21a9 9 0 100-18 9 9 0 000 18zM12 11v6M12 7.5h.01"/></symbol>
+<symbol id="i-out" viewBox="0 0 24 24"><path d="M10 4H5v16h5M15 8l4 4-4 4M19 12H9"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><path d="M12 21a9 9 0 100-18 9 9 0 000 18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol>
+<symbol id="i-theme" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z"/></symbol>
+</defs></svg>
+<header class="site topbar"><div class="wrap">
+<button type="button" class="menu-btn" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-haspopup="dialog" data-i18n-attr="aria-label:nav.menu"><span class="burger" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-label" data-i18n="nav.menu">Menu</span></button>
+<a class="brand" href="/"><img src="/static/favicon.svg" alt="" width="28" height="28">SentryDoc AI</a>
+<span class="spacer"></span>
+<a class="btn cta guest-only" href="/app" data-i18n="nav.app">Open the app</a>
+</div></header>
+<div class="scrim" id="nav-scrim" hidden></div>
+<aside id="site-nav" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+<div class="drawer-head">
+<div class="drawer-brand"><img src="/static/favicon.svg" alt="" width="34" height="34"><div><strong id="drawer-title">SentryDoc AI</strong><span class="tag-line" data-i18n="nav.tagline">Document risk assessment</span></div></div>
+<button type="button" class="drawer-close" id="nav-close" data-i18n-attr="aria-label:nav.close"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button>
+</div>
+<div class="drawer-user app-only" hidden><span class="avatar sm" id="drawer-avatar" aria-hidden="true">?</span><div><span class="tag-line" data-i18n="nav.signedInAs">Signed in as</span><strong id="drawer-email"></strong></div></div>
+<div class="drawer-body">
+<nav aria-label="Primary" data-i18n-attr="aria-label:nav.primary">
+<h2 class="sec" data-i18n="nav.sec.main">Navigate</h2>
+<ul>
+<li><a href="/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-home"/></svg><span data-i18n="nav.home">Home</span></a></li>
+<li class="guest-only"><a href="/app"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg><span data-i18n="nav.app">Open the app</span></a></li>
+<li class="app-only" hidden><button type="button" class="navlink" id="nav-dashboard"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-dash"/></svg><span data-i18n="nav.dashboard">Dashboard</span></button></li>
+<li class="app-only" hidden><button type="button" class="navlink" id="nav-upload"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-upload"/></svg><span data-i18n="nav.analyze">New analysis</span></button></li>
+<li class="app-only" hidden><button type="button" class="navlink" id="nav-settings"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-user"/></svg><span data-i18n="nav.account">Account &amp; privacy</span></button></li>
+</ul>
+<h2 class="sec" data-i18n="nav.sec.legal">Legal &amp; info</h2>
+<ul>
+<li><a href="/privacy"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-lock"/></svg><span data-i18n="footer.privacy">Privacy Policy</span></a></li>
+<li><a href="/terms"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-doc"/></svg><span data-i18n="footer.terms">Terms of Service</span></a></li>
+<li><a href="/cookies"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-cookie"/></svg><span data-i18n="footer.cookies">Cookie Policy</span></a></li>
+<li><a href="/refunds"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-card"/></svg><span data-i18n="footer.refunds">Refund Policy</span></a></li>
+<li><a href="/accessibility"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-access"/></svg><span data-i18n="footer.accessibility">Accessibility</span></a></li>
+<li><a href="/about"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-info"/></svg><span data-i18n="footer.about">About &amp; contact</span></a></li>
+</ul>
+</nav>
+<h2 class="sec" data-i18n="nav.sec.prefs">Preferences</h2>
+<div class="pref-row"><span class="pref-name"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-globe"/></svg><span data-i18n="nav.language">Language</span></span>
+<div class="lang" role="group" data-i18n-attr="aria-label:nav.language"><button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button><button type="button" data-lang="hi" lang="hi" aria-pressed="false">हिन्दी</button></div></div>
+<div class="pref-row"><span class="pref-name"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-theme"/></svg><span data-i18n="nav.theme">Theme</span></span>
+<button type="button" class="theme-btn" id="theme-toggle" aria-label="Switch to dark theme"><span class="ticon" aria-hidden="true">&#9790;</span><span class="tlabel"></span></button></div>
+</div>
+<div class="drawer-foot">
+<button type="button" class="signout app-only" id="btn-logout" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-out"/></svg><span data-i18n="nav.signout">Sign out</span></button>
+<p data-i18n="footer.note">AI-generated risk signals only. Not a certification of authenticity.</p>
+</div>
+</aside>
+<main id="main" class="wrap" tabindex="-1">
+<div id="status" role="status" aria-live="polite" class="hint"></div>
+<div id="alert" role="alert"></div>
+
+<!-- LOGIN -->
+<section id="view-login" hidden aria-labelledby="h-login">
+  <h1 id="h-login" tabindex="-1" data-i18n="login.title">Sign in</h1>
+  <div class="card">
+    <p data-i18n="login.intro">Enter your email address and we will send a one-time verification code. No password is needed. The address is used only to send sign-in codes.</p>
+    <form id="form-email" novalidate>
+      <label for="email" data-i18n="login.email">Email address</label>
+      <input id="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="email-hint">
+      <p id="email-hint" class="hint" data-i18n="login.hint">Example: name@example.com</p>
+      <label class="check"><input id="accept-terms" type="checkbox"> <span data-i18n-html="login.accept">I have read and accept the <a href="/terms">Terms of Service</a> and <a href="/privacy">Privacy Policy</a>.</span></label>
+      <label class="check"><input id="confirm-adult" type="checkbox"> <span data-i18n="login.adult">I confirm I am 18 years of age or older. SentryDoc AI is not intended for children.</span></label>
+      <button type="submit" id="btn-send" data-i18n="login.send">Send verification code</button>
+    </form>
+  </div>
+</section>
+
+<!-- OTP -->
+<section id="view-otp" hidden aria-labelledby="h-otp">
+  <h1 id="h-otp" tabindex="-1" data-i18n="otp.title">Enter your code</h1>
+  <div class="card">
+    <p id="otp-info" data-i18n="otp.info">If the address is valid, a 6-digit code was sent. It expires in a few minutes.</p>
+    <form id="form-otp" novalidate>
+      <label for="otp" data-i18n="otp.label">6-digit verification code</label>
+      <input id="otp" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" required>
+      <p><button type="submit" id="btn-verify" data-i18n="otp.verify">Verify and sign in</button>
+      <button type="button" class="secondary" id="btn-resend" data-i18n="otp.resend">Resend code</button>
+      <button type="button" class="link" id="btn-back" data-i18n="otp.back">Use a different email</button></p>
+      <p id="resend-hint" class="hint"></p>
+    </form>
+  </div>
+</section>
+
+<!-- SIGNED-IN SHELL -->
+<div id="shell" hidden>
+
+  <section id="view-dashboard" hidden aria-labelledby="h-dash">
+    <div class="card profile">
+      <div class="who">
+        <div class="avatar" id="avatar" aria-hidden="true">?</div>
+        <div><h1 id="h-dash" tabindex="-1" data-i18n="dash.welcome">Welcome back</h1>
+          <p id="dash-email"></p><p class="hint" id="dash-since"></p></div>
+      </div>
+      <button type="button" id="btn-dash-new" data-i18n="dash.new">New analysis</button>
+    </div>
+    <div class="stats" id="stats"></div>
+    <div class="card"><h2 data-i18n="dash.dist">Results by risk level</h2><div class="dist" id="dist"></div></div>
+    <div class="card">
+      <h2 data-i18n="dash.history">Check history</h2>
+      <div class="toolbar">
+        <div><label for="hist-filter" data-i18n="dash.filter">Show</label><select id="hist-filter"></select></div>
+        <button type="button" class="danger" id="btn-hist-clear" data-i18n="dash.clear">Clear all history</button>
+      </div>
+      <ul class="hist" id="hist"></ul>
+      <p class="hint" data-i18n="dash.note">History keeps only a short summary of each check (file name, document type, risk score, summary). The document itself and its page images are never stored and are deleted automatically.</p>
+    </div>
+    <div class="card"><h2 data-i18n="up.open">Open document</h2><ul id="doc-list"></ul></div>
+  </section>
+
+  <section id="view-upload" hidden aria-labelledby="h-upload">
+    <h1 id="h-upload" tabindex="-1" data-i18n="up.title">Analyse a document</h1>
+    <div class="card">
+      <p id="upload-limits" class="hint"></p>
+      <form id="form-upload" novalidate>
+        <label for="file" data-i18n="up.file">Document (PDF, PNG, JPG or JPEG)</label>
+        <input id="file" type="file" accept=".pdf,.png,.jpg,.jpeg,application/pdf,image/png,image/jpeg" required aria-describedby="upload-terms">
+        <label for="model" data-i18n="up.model">Analysis model</label>
+        <select id="model"></select>
+        <div id="upload-terms" class="notice"><p id="upload-notice"></p></div>
+        <label class="check"><input id="confirm-auth" type="checkbox"> <span data-i18n="up.confirm">I am authorised to upload this document and I understand it will be processed by Google Gemini.</span></label>
+        <button type="submit" id="btn-analyze" data-i18n="up.go">Analyse document</button>
+      </form>
+      <p id="busy" hidden class="hint" data-i18n="up.busy">Analysing… this can take up to a minute.</p>
+    </div>
+  </section>
+
+  <section id="view-work" hidden aria-labelledby="h-work">
+    <h1 id="h-work" tabindex="-1" data-i18n="res.title">Analysis results</h1>
+    <p class="hint" id="expiry"></p>
+    <div class="workspace">
+      <div>
+        <div class="card">
+          <h2 data-i18n="res.preview">Document preview</h2>
+          <div class="pager" role="group" data-i18n-attr="aria-label:res.pager">
+            <button type="button" class="secondary" id="prev" data-i18n="res.prev">Previous page</button>
+            <span id="page-label" aria-live="polite"></span>
+            <button type="button" class="secondary" id="next" data-i18n="res.next">Next page</button>
+          </div>
+          <div class="preview" id="preview"><img id="page-img" alt="" ></div>
+          <p class="hint" data-i18n="res.bboxHint">Numbered boxes are approximate AI-generated locations of findings. The findings list and extracted fields beside this preview are the text alternative for the image.</p>
+        </div>
+      </div>
+      <div>
+        <div class="card" id="risk-card"></div>
+        <div class="card"><h2 data-i18n="res.findings">Findings</h2><div id="findings"></div></div>
+        <div class="card"><h2 data-i18n="res.fields">Extracted fields</h2><div id="fields"></div></div>
+        <div class="card"><h2 data-i18n="res.meta">Metadata observations</h2><p class="hint" data-i18n="res.metaHint">Rule-based and contextual. Not proof of anything on its own.</p><div id="meta"></div></div>
+        <div class="card"><h2 data-i18n="res.limits">Limitations and next steps</h2><div id="limits"></div></div>
+        <div class="card">
+          <h2 data-i18n="res.ask">Ask about this document</h2>
+          <div class="chatlog" id="chatlog" role="log" aria-live="polite" data-i18n-attr="aria-label:res.chatLog"></div>
+          <form id="form-chat" novalidate>
+            <label for="chat-q" data-i18n="res.q">Your question</label>
+            <textarea id="chat-q" rows="2" maxlength="2000"></textarea>
+            <p><button type="submit" id="btn-chat" data-i18n="res.askBtn">Ask</button></p>
+          </form>
+        </div>
+        <div class="card">
+          <button type="button" id="btn-report" data-i18n="res.download">Download report (HTML)</button>
+          <button type="button" class="danger" id="btn-delete-doc" data-i18n="res.deleteDoc">Delete this document now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="view-settings" hidden aria-labelledby="h-settings">
+    <h1 id="h-settings" tabindex="-1" data-i18n="set.title">Account &amp; privacy</h1>
+    <div class="card"><h2 data-i18n="set.data">Your data</h2><dl id="acct"></dl>
+      <p data-i18n-html="set.dataLink">See the <a href="/privacy">Privacy Policy</a> for how each item is used and retained.</p></div>
+    <div class="card"><h2 data-i18n="set.prefs">Preferences</h2>
+      <label for="pref-model" data-i18n="set.model">Default analysis model</label><select id="pref-model"></select>
+      <p><button type="button" id="btn-pref" data-i18n="set.save">Save preference</button></p></div>
+    <div class="card"><h2 data-i18n="set.delDocs">Delete documents</h2>
+      <p data-i18n="set.delDocsText">Remove every document and analysis held in memory for your account.</p>
+      <button type="button" class="danger" id="btn-del-all" data-i18n="set.delDocsBtn">Delete all my open documents</button></div>
+    <div class="card"><h2 data-i18n="set.delHist">Delete history</h2>
+      <p data-i18n="set.delHistText">Remove the saved check history shown on your dashboard.</p>
+      <button type="button" class="danger" id="btn-del-hist" data-i18n="set.delHistBtn">Delete my history</button></div>
+    <div class="card"><h2 data-i18n="set.delAcct">Delete account</h2>
+      <p data-i18n="set.delAcctText">This permanently deletes your account record, consent record, preferences, check history, sign-in sessions and any open documents. It cannot be undone. Nothing else is stored about you by the application.</p>
+      <button type="button" class="danger" id="btn-del-account" data-i18n="set.delAcctBtn">Delete my account…</button></div>
+  </section>
+</div>
+</main>
+
+<dialog id="dlg-delete" aria-labelledby="dlg-title">
+  <form method="dialog" id="form-delete">
+    <h2 id="dlg-title" data-i18n="dlg.title">Delete your account?</h2>
+    <p data-i18n-html="dlg.text">This is permanent. Type <strong>DELETE</strong> to confirm.</p>
+    <label for="confirm-text" data-i18n="dlg.label">Confirmation</label>
+    <input id="confirm-text" type="text" autocomplete="off">
+    <p><button type="submit" class="danger" id="btn-confirm-delete" value="ok" data-i18n="dlg.confirm">Delete account</button>
+    <button type="button" class="secondary" id="btn-cancel-delete" data-i18n="dlg.cancel">Cancel</button></p>
+  </form>
+</dialog>
+
+<footer class="site"><div class="wrap"><ul><li><a href="/privacy" data-i18n="footer.privacy">Privacy Policy</a></li><li><a href="/terms" data-i18n="footer.terms">Terms of Service</a></li><li><a href="/cookies" data-i18n="footer.cookies">Cookie Policy</a></li><li><a href="/refunds" data-i18n="footer.refunds">Refund Policy</a></li><li><a href="/accessibility" data-i18n="footer.accessibility">Accessibility</a></li><li><a href="/about" data-i18n="footer.about">About &amp; contact</a></li></ul>
+<p data-i18n="footer.note">AI-generated risk signals only. Not a certification of authenticity.</p></div></footer>
+<div id="cookie-notice" role="region" aria-label="Cookie notice" data-i18n-attr="aria-label:cookie.aria" hidden><div class="wrap"><p data-i18n-html="cookie.text">SentryDoc AI uses one strictly necessary sign-in cookie and no analytics or advertising cookies. Your theme and language choice are kept in your browser only. <a href="/cookies">Cookie Policy</a></p><button type="button" id="cookie-ok" data-i18n="cookie.ok">OK</button></div></div>
+<script src="/static/js/notice.js"></script>
+<script src="/static/js/app.js"></script>
+</body>
+</html>
